@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#0a221c">
+  <title>Track Your Dhenora Order</title>
+  
+<link rel="stylesheet" href="/css/storefront.css">
+</head>
+<body>
+<main>
+  <p><a href="/">← Dhenora home</a></p>
+  <h1>Track your order</h1>
+  <p>Enter the order number and the mobile number used at checkout.</p>
+  <form id="trackForm">
+    <div class="field"><label for="orderId">Order number</label><input id="orderId" required maxlength="50" placeholder="Example: DHN12345678"></div>
+    <div class="field"><label for="phone">Registered 10-digit mobile number</label><input id="phone" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number"></div>
+    <button id="submit" type="submit">Find my order</button>
+  </form>
+  <p id="message" role="status"></p>
+  <section id="result" aria-live="polite"></section>
+</main>
+<script src="/js/config.js"></script>
+<script src="/js/utils.js"></script>
+<script src="/js/storefront/tracking.js"></script>
+</body>
+</html>

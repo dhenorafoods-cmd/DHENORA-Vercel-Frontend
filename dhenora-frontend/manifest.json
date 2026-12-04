@@ -1,0 +1,16 @@
+{
+  "name": "Dhenora",
+  "short_name": "Dhenora",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a221c",
+  "theme_color": "#0a221c",
+  "description": "Dhenora online store",
+  "icons": [
+    {
+      "src": "/assets/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
